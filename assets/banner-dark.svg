@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="248" viewBox="0 0 896 248" role="img" aria-label="nnnnbbbplus Flagship Hero Banner">
+  <defs>
+    <filter id="hero-shadow" x="-3%" y="-4%" width="106%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.06" />
+    </filter>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fbff" />
+      <stop offset="100%" stop-color="#eef6ff" />
+    </linearGradient>
+    <linearGradient id="hero-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="45%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <radialGradient id="hero-aura-1" cx="85%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-aura-2" cx="15%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="arch-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0284c7" stroke-width="0.6" stroke-opacity="0.08" />
+    </pattern>
+    <clipPath id="hero-clip">
+      <rect x="6" y="4" width="884" height="232" rx="22" />
+    </clipPath>
+  </defs>
+
+  <rect x="6" y="4" width="884" height="232" rx="22" fill="#ffffff" filter="url(#hero-shadow)" />
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="6" y="4" width="884" height="232" fill="url(#hero-bg)" />
+    <rect x="6" y="4" width="884" height="232" fill="url(#arch-grid)" />
+    <rect x="6" y="4" width="884" height="232" fill="url(#hero-aura-1)" />
+    <rect x="6" y="4" width="884" height="232" fill="url(#hero-aura-2)" />
+    <rect x="6" y="4" width="884" height="5" fill="url(#hero-top-bar)" />
+    <!-- Subtle Giant Architectural Watermark -->
+    <text x="510" y="218" fill="#0284c7" fill-opacity="0.045" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="900" letter-spacing="-2">DGKNCN</text>
+  </g>
+  <rect x="6" y="4" width="884" height="232" rx="22" fill="none" stroke="#cbd5e1" stroke-width="1.3" />
+
+  <!-- Top Crest Pill -->
+  <rect x="42" y="32" width="268" height="28" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1" />
+  <circle cx="59" cy="46" r="4" fill="#0284c7" />
+  <text x="72" y="50" fill="#1d4ed8" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">AI EXPLORER · OPEN-SOURCE BUILDER</text>
+
+  <!-- Grand Display Headline -->
+  <text x="42" y="112">
+    <tspan fill="url(#brand-grad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="900" letter-spacing="-1">nnnnbbbplus</tspan>
+    <tspan dx="14" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">@Dgkncn · Doğukan CAN</tspan>
+  </text>
+
+  <!-- Confident Tagline -->
+  <text x="42" y="148" fill="#1e293b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">一个 AI 重度试用者  ·  专注 AI 智能体工作流与自动化效率工具</text>
+
+  <!-- Bottom Identity Badges -->
+  <rect x="42" y="174" width="218" height="34" rx="10" fill="#0284c7" />
+  <text x="151" y="196" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">𝕏  官方推特 @zixunclub  ↗</text>
+
+  <rect x="272" y="174" width="224" height="34" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2" />
+  <text x="384" y="196" text-anchor="middle" fill="#047857" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">✦  AI 商店 51xueai.org</text>
+
+  <!-- Right Floating Glass Monolith (Metrics) -->
+  <g transform="translate(548, 32)">
+    <rect x="0" y="0" width="308" height="176" rx="18" fill="#ffffff" fill-opacity="0.92" stroke="#bae6fd" stroke-width="1.4" />
+    <text x="24" y="29" fill="#0369a1" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1">GITHUB LIVE IMPACT</text>
+    <circle cx="272" cy="25" r="3.5" fill="#10b981" />
+    <text x="262" y="29" text-anchor="end" fill="#059669" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">VERIFIED</text>
+    <line x1="24" y1="42" x2="284" y2="42" stroke="#e2e8f0" stroke-width="1" />
+
+    <!-- 3 Grand KPI Columns -->
+    <text x="58" y="92" text-anchor="middle" fill="#d97706" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="900">228</text>
+    <text x="58" y="116" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">★ 累计标星</text>
+
+    <line x1="108" y1="58" x2="108" y2="124" stroke="#f1f5f9" stroke-width="1.5" />
+
+    <text x="156" y="92" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="900">107</text>
+    <text x="156" y="116" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">开源 Forks</text>
+
+    <line x1="206" y1="58" x2="206" y2="124" stroke="#f1f5f9" stroke-width="1.5" />
+
+    <text x="252" y="92" text-anchor="middle" fill="#4f46e5" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="900">5</text>
+    <text x="252" y="116" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">公开仓库</text>
+
+    <rect x="20" y="136" width="268" height="26" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <text x="154" y="153" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Python · JavaScript · Browser / Mobile</text>
+  </g>
+</svg>

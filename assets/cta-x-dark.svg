@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="132" viewBox="0 0 896 132" role="img" aria-label="关注官方推特 @zixunclub">
+  <defs>
+    <filter id="x-shadow" x="-3%" y="-6%" width="106%" height="118%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0284c7" flood-opacity="0.10" />
+    </filter>
+    <linearGradient id="x-banner-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff" />
+      <stop offset="50%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+    <linearGradient id="x-icon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="x-btn-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="4" width="884" height="116" rx="20" fill="url(#x-banner-bg)" stroke="#38bdf8" stroke-width="1.6" filter="url(#x-shadow)" />
+
+  <!-- Left Giant X Emblem -->
+  <rect x="34" y="28" width="68" height="68" rx="18" fill="url(#x-icon-grad)" />
+  <path transform="translate(51, 45) scale(1.42)" fill="#ffffff" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+
+  <!-- Center Grand Headline & Copy -->
+  <text x="122" y="55" fill="#0f172a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="900" letter-spacing="-0.3">关注官方推特  ·  @zixunclub</text>
+  <rect x="464" y="34" width="118" height="26" rx="13" fill="#0284c7" />
+  <text x="523" y="51" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="800">★ 关注走一波</text>
+
+  <text x="122" y="86" fill="#1e3a8a" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">大家来了都是朋友 · 第一时间分享前沿 AI 实测玩法、福利与开源工具动态</text>
+
+  <!-- Right Giant High-Contrast CTA Button -->
+  <rect x="638" y="34" width="222" height="56" rx="14" fill="url(#x-btn-grad)" />
+  <text x="749" y="68" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="800" letter-spacing="0.4">+ 立即关注 @zixunclub ↗</text>
+</svg>
