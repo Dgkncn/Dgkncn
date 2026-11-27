@@ -1,4 +1,7 @@
+.github/
 preview.html
 __pycache__/
 *.pyc
 .DS_Store
+scripts/.last_sync_state.json
+scripts/.auto_sync.log
