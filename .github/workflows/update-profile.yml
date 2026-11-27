@@ -1,0 +1,40 @@
+name: Auto-Update Profile Stats (Cloud 24/7)
+
+on:
+  schedule:
+    # Runs every 30 minutes on GitHub's cloud servers (24/7, even when local PC is off)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch live Stars/Forks and regenerate SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py --username "${{ github.repository_owner }}"
+
+      - name: Commit and push if metrics changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ README.md
+          if git diff --cached --quiet; then
+            echo "No Star/Fork changes detected; skipping commit."
+            exit 0
+          fi
+          git commit -m "chore(stats): auto-update live stars and forks [skip ci]"
+          git push
