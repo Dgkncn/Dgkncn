@@ -32,8 +32,8 @@
     <img alt="antigravity-auto-resume" src="./assets/project-antigravity-auto-resume-light.svg" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/Dgkncn/google-qr-sms-auto">
-    <img alt="google-qr-sms-auto" src="./assets/project-google-qr-sms-auto-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/ccdt-roxy-claude-guide">
+    <img alt="ccdt-roxy-claude-guide" src="./assets/project-ccdt-roxy-claude-guide-light.svg" width="49%" />
   </a>
 </p>
 <!-- PROJECTS:END -->
