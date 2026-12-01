@@ -10,11 +10,11 @@
 
   <!-- Title & Star Pill -->
   <text x="30" y="40" fill="#0f172a" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" font-weight="800">g1-acq-plus</text>
-  <rect x="334" y="21" width="76" height="26" rx="13" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" /><text x="372" y="38" text-anchor="middle" fill="#b45309" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">★ 530</text>
+  <rect x="334" y="21" width="76" height="26" rx="13" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" /><text x="372" y="38" text-anchor="middle" fill="#b45309" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">★ 531</text>
 
   <!-- Description -->
-  <text x="30" y="74" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">🚨【今日更新：Ultra 等口子都已经被封堵，还在发掘</text>
-  <text x="30" y="96" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">中，等待新的方案出来】Google One (iOS Shadowro…</text>
+  <text x="30" y="74" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开</text>
+  <text x="30" y="96" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">，20x 等口子都已经封堵，还在发掘中，等待新的方…</text>
 
   <!-- Footer -->
   <circle cx="35" cy="122" r="4.5" fill="#2563eb" />
