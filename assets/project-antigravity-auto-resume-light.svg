@@ -18,6 +18,6 @@
 
   <!-- Footer -->
   <circle cx="35" cy="122" r="4.5" fill="#2563eb" />
-  <text x="47" y="126" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Python  ·  12 Forks</text>
+  <text x="47" y="126" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Python  ·  13 Forks</text>
   <text x="410" y="126" text-anchor="end" fill="#0284c7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700">访问仓库 ↗</text>
 </svg>
