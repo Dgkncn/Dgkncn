@@ -10,7 +10,7 @@
 
   <!-- Title & Star Pill -->
   <text x="30" y="40" fill="#0f172a" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" font-weight="800">antigravity-auto-resume</text>
-  <rect x="334" y="21" width="76" height="26" rx="13" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" /><text x="372" y="38" text-anchor="middle" fill="#b45309" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">★ 21</text>
+  <rect x="334" y="21" width="76" height="26" rx="13" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" /><text x="372" y="38" text-anchor="middle" fill="#b45309" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">★ 22</text>
 
   <!-- Description -->
   <text x="30" y="74" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500">Google Antigravity (AGY 2.0)</text>
