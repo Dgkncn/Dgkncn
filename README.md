@@ -32,8 +32,8 @@
     <img alt="ccdt-roxy-claude-guide" src="./assets/project-ccdt-roxy-claude-guide-light.svg" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/Dgkncn/antigravity-auto-resume">
-    <img alt="antigravity-auto-resume" src="./assets/project-antigravity-auto-resume-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/ai-vuln-daily">
+    <img alt="ai-vuln-daily" src="./assets/project-ai-vuln-daily-light.svg" width="49%" />
   </a>
 </p>
 <!-- PROJECTS:END -->
