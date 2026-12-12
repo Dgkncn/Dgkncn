@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dgkncn/ai-vuln-daily">
-    <img alt="ai-vuln-daily" src="./assets/project-ai-vuln-daily-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/antigravity-breakarmor">
+    <img alt="antigravity-breakarmor" src="./assets/project-antigravity-breakarmor-light.svg" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/Dgkncn/ccdt-roxy-claude-guide">
-    <img alt="ccdt-roxy-claude-guide" src="./assets/project-ccdt-roxy-claude-guide-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/ai-vuln-daily">
+    <img alt="ai-vuln-daily" src="./assets/project-ai-vuln-daily-light.svg" width="49%" />
   </a>
 </p>
 <!-- PROJECTS:END -->
