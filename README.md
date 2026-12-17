@@ -32,8 +32,8 @@
     <img alt="antigravity-breakarmor" src="./assets/project-antigravity-breakarmor-light.svg" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/Dgkncn/ai-vuln-daily">
-    <img alt="ai-vuln-daily" src="./assets/project-ai-vuln-daily-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/codex-breakarmor">
+    <img alt="codex-breakarmor" src="./assets/project-codex-breakarmor-light.svg" width="49%" />
   </a>
 </p>
 <!-- PROJECTS:END -->
