@@ -81,7 +81,7 @@
 
     <line x1="108" y1="58" x2="108" y2="124" stroke="#f1f5f9" stroke-width="1.5" />
 
-    <text x="156" y="92" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="900">670</text>
+    <text x="156" y="92" text-anchor="middle" fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32" font-weight="900">671</text>
     <text x="156" y="116" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">开源 Forks</text>
 
     <line x1="206" y1="58" x2="206" y2="124" stroke="#f1f5f9" stroke-width="1.5" />
