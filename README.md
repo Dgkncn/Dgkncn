@@ -22,14 +22,14 @@
     <img alt="g1-acq-plus" src="./assets/project-g1-acq-plus-light.svg" width="49%" />
   </a>
   &nbsp;
-  <a href="https://github.com/Dgkncn/google-qr-sms-auto-helper">
-    <img alt="google-qr-sms-auto-helper" src="./assets/project-google-qr-sms-auto-helper-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/antigravity-breakarmor">
+    <img alt="antigravity-breakarmor" src="./assets/project-antigravity-breakarmor-light.svg" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dgkncn/antigravity-breakarmor">
-    <img alt="antigravity-breakarmor" src="./assets/project-antigravity-breakarmor-light.svg" width="49%" />
+  <a href="https://github.com/Dgkncn/google-qr-sms-auto-helper">
+    <img alt="google-qr-sms-auto-helper" src="./assets/project-google-qr-sms-auto-helper-light.svg" width="49%" />
   </a>
   &nbsp;
   <a href="https://github.com/Dgkncn/codex-breakarmor">
